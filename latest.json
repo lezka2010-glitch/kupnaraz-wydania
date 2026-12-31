@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "0.9",
-  "sha256": "4b895eda09cdf901de18126c8c63051353eb04bd61a0455fa459b65aae0bd7ea",
-  "notes": "Koszyk w katalogu, przepisy z książką kucharską, pasek pobierania aktualizacji, poprawka sprawdzania podpisu."
+  "versionCode": 10,
+  "versionName": "0.10",
+  "sha256": "c4821ecbaf518ba5615c998a119819d8fe8e4a7ccd577fd36e0d7684109c3772",
+  "notes": "Poprawka: po usunięciu produktu gestem nie zostaje czerwone tło."
 }
