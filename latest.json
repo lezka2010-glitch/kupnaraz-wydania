@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "0.4",
-  "sha256": "d59a3a3f5f50a05277f23a8f3cc8467586e81dbee80a2c9c8d0543d13684aa72",
-  "notes": "Katalog od razu zaznacza dodane produkty."
+  "versionCode": 5,
+  "versionName": "0.5",
+  "sha256": "f235e3b05ec075665d81326918dec778ab4ee524579c7d47b2729c0364c689c5",
+  "notes": "Drobne poprawki i przygotowanie pod podgląd testerów."
 }
