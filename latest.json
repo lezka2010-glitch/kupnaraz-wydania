@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "0.6",
-  "sha256": "ad650833503b074db4fbc10152e872bf8d98d2f0575174cd91deef961998f495",
-  "notes": "Katalog 1024 produktów w 24 działach i wyszukiwarka, która rozumie potoczne nazwy i literówki."
+  "versionCode": 7,
+  "versionName": "0.7",
+  "sha256": "2f33905fc5ba16ef3c4b40fc1654b991c24759a93b2860bbcb7e8f2a1e497041",
+  "notes": "Płynny pasek działów, przesuwanie palcem między działami, bez działu Dania gotowe."
 }
