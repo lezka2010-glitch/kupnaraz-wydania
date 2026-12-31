@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "0.5",
-  "sha256": "f235e3b05ec075665d81326918dec778ab4ee524579c7d47b2729c0364c689c5",
-  "notes": "Drobne poprawki i przygotowanie pod podgląd testerów."
+  "versionCode": 6,
+  "versionName": "0.6",
+  "sha256": "ad650833503b074db4fbc10152e872bf8d98d2f0575174cd91deef961998f495",
+  "notes": "Katalog 1024 produktów w 24 działach i wyszukiwarka, która rozumie potoczne nazwy i literówki."
 }
