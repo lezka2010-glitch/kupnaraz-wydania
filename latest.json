@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "0.11",
-  "sha256": "92c5c1ab2f29b891f01227316eda7a584ebc5e22a085d5bebd6ebbadc01bd9c7",
-  "notes": "Aktualizacja pobiera się tylko raz – koniec z przerwaną instalacją."
+  "versionCode": 15,
+  "versionName": "0.15",
+  "sha256": "c51e51daf997f1063699ba7ec3f8feea58862487531f4c26d6863c9dba6375ff",
+  "notes": "Powiadomienia, gdy ktoś coś dopisze albo kupi, nowy wygląd okienek i „Co nowego” po aktualizacji."
 }
