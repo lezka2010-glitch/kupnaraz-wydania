@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "0.7",
-  "sha256": "2f33905fc5ba16ef3c4b40fc1654b991c24759a93b2860bbcb7e8f2a1e497041",
-  "notes": "Płynny pasek działów, przesuwanie palcem między działami, bez działu Dania gotowe."
+  "versionCode": 9,
+  "versionName": "0.9",
+  "sha256": "4b895eda09cdf901de18126c8c63051353eb04bd61a0455fa459b65aae0bd7ea",
+  "notes": "Koszyk w katalogu, przepisy z książką kucharską, pasek pobierania aktualizacji, poprawka sprawdzania podpisu."
 }
