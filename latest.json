@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "0.10",
-  "sha256": "c4821ecbaf518ba5615c998a119819d8fe8e4a7ccd577fd36e0d7684109c3772",
-  "notes": "Poprawka: po usunięciu produktu gestem nie zostaje czerwone tło."
+  "versionCode": 11,
+  "versionName": "0.11",
+  "sha256": "92c5c1ab2f29b891f01227316eda7a584ebc5e22a085d5bebd6ebbadc01bd9c7",
+  "notes": "Aktualizacja pobiera się tylko raz – koniec z przerwaną instalacją."
 }
