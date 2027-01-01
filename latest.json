@@ -1,6 +1,6 @@
 {
-  "versionCode": 16,
-  "versionName": "0.16",
-  "sha256": "ca9c4e6de3383637f3c2ce45f86532b0853ae3bebf1f71448cb36a1f823ff2f3",
-  "notes": "Automatyczne aktualizacje – aplikacja sama sprawdza i instaluje nowe wersje"
+  "versionCode": 18,
+  "versionName": "0.18",
+  "sha256": "2dee1209cec42c5c21f67e696cea8f80c584b549e0c363e90312ada8be9e42c8",
+  "notes": "40 dokładniejszych działów, pokrewne produkty obok siebie, połączone powtórki, 7 nowych produktów, szybsza wyszukiwarka"
 }
