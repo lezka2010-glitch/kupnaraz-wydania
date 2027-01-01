@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "0.15",
-  "sha256": "c51e51daf997f1063699ba7ec3f8feea58862487531f4c26d6863c9dba6375ff",
-  "notes": "Powiadomienia, gdy ktoś coś dopisze albo kupi, nowy wygląd okienek i „Co nowego” po aktualizacji."
+  "versionCode": 16,
+  "versionName": "0.16",
+  "sha256": "ca9c4e6de3383637f3c2ce45f86532b0853ae3bebf1f71448cb36a1f823ff2f3",
+  "notes": "Automatyczne aktualizacje – aplikacja sama sprawdza i instaluje nowe wersje"
 }
