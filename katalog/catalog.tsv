@@ -1,0 +1,997 @@
+Jabłka	p_jablka	Owoce
+Jabłka zielone	p_jablka_zielone	Owoce
+Jabłka do pieczenia	p_jablka_do_pieczenia	Owoce
+Gruszki	p_gruszki	Owoce
+Banany	p_banany	Owoce
+Banany bio	p_banany_bio	Owoce
+Cytryny	p_cytryny	Owoce
+Limonki	p_limonki	Owoce
+Pomarańcze	p_pomarancze	Owoce
+Mandarynki	p_mandarynki	Owoce
+Grejpfrut	p_grejpfrut	Owoce
+Pomelo	p_pomelo	Owoce
+Winogrona	p_winogrona	Owoce
+Winogrona czerwone	p_winogrona_czerwone	Owoce
+Winogrona zielone	p_winogrona_zielone	Owoce
+Truskawki	p_truskawki	Owoce
+Poziomki	p_poziomki	Owoce
+Maliny	p_maliny	Owoce
+Jeżyny	p_jezyny	Owoce
+Borówki	p_borowki	Owoce
+Jagody	p_jagody	Owoce
+Porzeczki	p_porzeczki	Owoce
+Agrest	p_agrest	Owoce
+Żurawina świeża	p_zurawina_swieza	Owoce
+Czereśnie	p_czeresnie	Owoce
+Wiśnie	p_wisnie	Owoce
+Daktyle	p_daktyle	Bakalie i orzechy
+Rodzynki	p_rodzynki	Bakalie i orzechy
+Śliwki	p_sliwki	Owoce
+Morele suszone	p_morele_suszone	Bakalie i orzechy
+Śliwki suszone	p_sliwki_suszone	Bakalie i orzechy
+Żurawina suszona	p_zurawina_suszona	Bakalie i orzechy
+Brzoskwinie	p_brzoskwinie	Owoce
+Nektarynki	p_nektarynki	Owoce
+Morele	p_morele	Owoce
+Arbuz	p_arbuz	Owoce
+Melon	p_melon	Owoce
+Kiwi	p_kiwi	Owoce
+Ananas	p_ananas	Owoce
+Mango	p_mango	Owoce
+Orzechy włoskie	p_orzechy_wloskie	Bakalie i orzechy
+Orzechy laskowe	p_orzechy_laskowe	Bakalie i orzechy
+Migdały	p_migdaly	Bakalie i orzechy
+Pistacje	p_pistacje	Bakalie i orzechy
+Nerkowce	p_nerkowce	Bakalie i orzechy
+Mieszanka studencka	p_mieszanka_studencka	Bakalie i orzechy
+Pomidory	p_pomidory	Warzywa
+Pomidorki koktajlowe	p_pomidorki_koktajlowe	Warzywa
+Pomidor malinowy	p_pomidor_malinowy	Warzywa
+Pomidor śliwkowy	p_pomidor_sliwkowy	Warzywa
+Ogórki	p_ogorki	Warzywa
+Ogórek gruntowy	p_ogorek_gruntowy	Warzywa
+Ogórek szklarniowy	p_ogorek_szklarniowy	Warzywa
+Papryka	p_papryka	Warzywa
+Papryka czerwona	p_papryka_czerwona	Warzywa
+Papryka żółta	p_papryka_zolta	Warzywa
+Papryka zielona	p_papryka_zielona	Warzywa
+Papryczka chili	p_papryczka_chili	Warzywa
+Pieczarki	p_pieczarki	Grzyby
+Ziemniaki	p_ziemniaki	Warzywa
+Ziemniaki młode	p_ziemniaki_mlode	Warzywa
+Bataty	p_bataty	Warzywa
+Marchew	p_marchew	Warzywa
+Pietruszka	p_pietruszka	Warzywa
+Natka pietruszki	p_natka_pietruszki	Zioła świeże
+Koperek	p_koperek	Zioła świeże
+Szczypiorek	p_szczypiorek	Zioła świeże
+Pasternak	p_pasternak	Warzywa
+Seler	p_seler	Warzywa
+Seler naciowy	p_seler_naciowy	Warzywa
+Włoszczyzna	p_wloszczyzna	Warzywa
+Buraki	p_buraki	Warzywa
+Rzodkiewka	p_rzodkiewka	Warzywa
+Chrzan korzeń	p_chrzan_korzen	Warzywa
+Imbir	p_imbir	Warzywa
+Cebula	p_cebula	Warzywa
+Cebula czerwona	p_cebula_czerwona	Warzywa
+Dymka	p_dymka	Warzywa
+Por	p_por	Warzywa
+Czosnek	p_czosnek	Warzywa
+Sałata	p_salata	Warzywa
+Sałata lodowa	p_salata_lodowa	Warzywa
+Sałata masłowa	p_salata_maslowa	Warzywa
+Sałata rzymska	p_salata_rzymska	Warzywa
+Mix sałat	p_mix_salat	Warzywa
+Rukola	p_rukola	Warzywa
+Roszponka	p_roszponka	Warzywa
+Szpinak	p_szpinak	Warzywa
+Jarmuż	p_jarmuz	Warzywa
+Kapusta	p_kapusta	Warzywa
+Kapusta młoda	p_kapusta_mloda	Warzywa
+Kapusta czerwona	p_kapusta_czerwona	Warzywa
+Kapusta pekińska	p_kapusta_pekinska	Warzywa
+Kapusta włoska	p_kapusta_wloska	Warzywa
+Kapusta kiszona	p_kapusta_kiszona	Warzywa
+Brokuł	p_brokul	Warzywa
+Mięta	p_mieta	Zioła świeże
+Rozmaryn	p_rozmaryn	Zioła świeże
+Tymianek	p_tymianek	Zioła świeże
+Kalafior	p_kalafior	Warzywa
+Brukselka	p_brukselka	Warzywa
+Kalarepa	p_kalarepa	Warzywa
+Cukinia	p_cukinia	Warzywa
+Chleb	p_chleb	Pieczywo
+Chleb pszenny	p_chleb_pszenny	Pieczywo
+Chleb żytni	p_chleb_zytni	Pieczywo
+Chleb razowy	p_chleb_razowy	Pieczywo
+Chleb pełnoziarnisty	p_chleb_pelnoziarnisty	Pieczywo
+Chleb wieloziarnisty	p_chleb_wieloziarnisty	Pieczywo
+Chleb na zakwasie	p_chleb_na_zakwasie	Pieczywo
+Chleb bezglutenowy	p_chleb_bezglutenowy	Pieczywo
+Chleb tostowy	p_chleb_tostowy	Pieczywo
+Bułki	p_bulki	Pieczywo
+Kajzerki	p_kajzerki	Pieczywo
+Bułki grahamki	p_bulki_grahamki	Pieczywo
+Bułki wieloziarniste	p_bulki_wieloziarniste	Pieczywo
+Bułki maślane	p_bulki_maslane	Pieczywo
+Bułki do hot-dogów	p_bulki_do_hot_dogow	Pieczywo
+Bułki do burgerów	p_bulki_do_burgerow	Pieczywo
+Bagietka	p_bagietka	Pieczywo
+Bułka paryska	p_bulka_paryska	Pieczywo
+Ciabatta	p_ciabatta	Pieczywo
+Focaccia	p_focaccia	Pieczywo
+Rogaliki	p_rogaliki	Pieczywo
+Rogal świętomarciński	p_rogal_swietomarcinski	Pieczywo
+Chałka	p_chalka	Pieczywo
+Drożdżówki	p_drozdzowki	Pieczywo
+Pączki	p_paczki	Pieczywo
+Bajgle	p_bajgle	Pieczywo
+Precle	p_precle	Pieczywo
+Tortille	p_tortille	Pieczywo
+Pita	p_pita	Pieczywo
+Chlebek naan	p_chlebek_naan	Pieczywo
+Pieczywo chrupkie	p_pieczywo_chrupkie	Pieczywo
+Wafle ryżowe	p_wafle_ryzowe	Pieczywo
+Mleko	p_mleko	Nabiał
+Mleko 1,5%	p_mleko_1_5	Nabiał
+Mleko 2%	p_mleko_2	Nabiał
+Mleko 3,2%	p_mleko_3_2	Nabiał
+Mleko UHT	p_mleko_uht	Nabiał
+Ser żółty	p_ser_zolty	Sery
+Ser gouda	p_ser_gouda	Sery
+Ser cheddar	p_ser_cheddar	Sery
+Ser w plastrach	p_ser_w_plastrach	Sery
+Ser tarty	p_ser_tarty	Sery
+Ser topiony	p_ser_topiony	Sery
+Mleko bez laktozy	p_mleko_bez_laktozy	Nabiał
+Mleko skondensowane	p_mleko_skondensowane	Nabiał
+Twaróg	p_twarog	Sery
+Mleko roślinne	p_mleko_roslinne	Nabiał
+Napój owsiany	p_napoj_owsiany	Nabiał
+Napój sojowy	p_napoj_sojowy	Nabiał
+Napój migdałowy	p_napoj_migdalowy	Nabiał
+Jajka	p_jajka	Nabiał
+Jajka wolny wybieg	p_jajka_wolny_wybieg	Nabiał
+Jajka przepiórcze	p_jajka_przepiorcze	Nabiał
+Masło	p_maslo	Nabiał
+Masło klarowane	p_maslo_klarowane	Nabiał
+Margaryna	p_margaryna	Nabiał
+Śmietana	p_smietana	Nabiał
+Śmietana 12%	p_smietana_12	Nabiał
+Śmietana 18%	p_smietana_18	Nabiał
+Śmietanka 18%	p_smietanka_18	Nabiał
+Śmietanka 30%	p_smietanka_30	Nabiał
+Śmietanka 36%	p_smietanka_36	Nabiał
+Śmietanka do kawy	p_smietanka_do_kawy	Nabiał
+Jogurt naturalny	p_jogurt_naturalny	Nabiał
+Twaróg chudy	p_twarog_chudy	Sery
+Twaróg półtłusty	p_twarog_poltlusty	Sery
+Twaróg tłusty	p_twarog_tlusty	Sery
+Twarożek	p_twarozek	Sery
+Serek wiejski	p_serek_wiejski	Sery
+Serek kanapkowy	p_serek_kanapkowy	Sery
+Serki homogenizowane	p_serki_homogenizowane	Sery
+Mozzarella	p_mozzarella	Sery
+Mozzarella tarta	p_mozzarella_tarta	Sery
+Feta	p_feta	Sery
+Jogurt grecki	p_jogurt_grecki	Nabiał
+Skyr	p_skyr	Nabiał
+Jogurty owocowe	p_jogurty_owocowe	Nabiał
+Jogurt pitny	p_jogurt_pitny	Nabiał
+Jogurt bez laktozy	p_jogurt_bez_laktozy	Nabiał
+Kefir	p_kefir	Nabiał
+Filet z kurczaka	p_filet_z_kurczaka	Mięso
+Filet z kurczaka w kostce	p_filet_z_kurczaka_w_kostce	Mięso
+Filet z kurczaka w paskach	p_filet_z_kurczaka_w_paskach	Mięso
+Polędwiczki z kurczaka	p_poledwiczki_z_kurczaka	Mięso
+Udka z kurczaka	p_udka_z_kurczaka	Mięso
+Podudzia z kurczaka	p_podudzia_z_kurczaka	Mięso
+Mięso z nogi kurczaka bez kości i skóry	p_mieso_z_nogi_kurczaka_bez_kosci_i_skory	Mięso
+Szynka	p_szynka	Wędliny
+Szynka gotowana	p_szynka_gotowana	Wędliny
+Szynka wędzona	p_szynka_wedzona	Wędliny
+Szynka drobiowa	p_szynka_drobiowa	Wędliny
+Polędwica	p_poledwica	Wędliny
+Skrzydełka	p_skrzydelka	Mięso
+Ćwiartki z kurczaka	p_cwiartki_z_kurczaka	Mięso
+Kurczak cały	p_kurczak_caly	Mięso
+Wątróbka drobiowa	p_watrobka_drobiowa	Mięso
+Mięso mielone drobiowe	p_mieso_mielone_drobiowe	Mięso
+Rosołowe	p_rosolowe	Mięso
+Filet z indyka	p_indyk_filet	Mięso
+Udziec z indyka	p_udziec_z_indyka	Mięso
+Mielone z indyka	p_mielone_z_indyka	Mięso
+Kaczka	p_kaczka	Mięso
+Pierś z kaczki	p_piers_z_kaczki	Mięso
+Schab bez kości	p_schab_bez_kosci	Mięso
+Schab z kością	p_schab_z_koscia	Mięso
+Kotlety schabowe	p_kotlety_schabowe	Mięso
+Karkówka	p_karkowka	Mięso
+Wędlina w plastrach	p_wedlina_w_plastrach	Wędliny
+Mortadela	p_mortadela	Wędliny
+Salami	p_salami	Wędliny
+Kabanosy	p_kabanosy	Wędliny
+Kiełbasa	p_kielbasa	Wędliny
+Kiełbasa śląska	p_kielbasa_slaska	Wędliny
+Kiełbasa krakowska	p_kielbasa_krakowska	Wędliny
+Kiełbasa żywiecka	p_kielbasa_zywiecka	Wędliny
+Kiełbasa swojska	p_kielbasa_swojska	Wędliny
+Kiełbasa na grilla	p_kielbasa_na_grilla	Wędliny
+Biała kiełbasa	p_biala_kielbasa	Wędliny
+Polędwiczki wieprzowe	p_poledwiczki_wieprzowe	Mięso
+Łopatka	p_lopatka	Mięso
+Żeberka	p_zeberka	Mięso
+Łosoś	p_losos	Ryby
+Łosoś wędzony	p_losos_wedzony	Ryby
+Łosoś wędzony na gorąco	p_losos_wedzony_na_goraco	Ryby
+Dorsz	p_dorsz	Ryby
+Dorsz wędzony	p_dorsz_wedzony	Ryby
+Mintaj	p_mintaj	Ryby
+Morszczuk	p_morszczuk	Ryby
+Halibut	p_halibut	Ryby
+Tilapia	p_tilapia	Ryby
+Flądra	p_fladra	Ryby
+Pstrąg	p_pstrag	Ryby
+Karp	p_karp	Ryby
+Sandacz	p_sandacz	Ryby
+Szczupak	p_szczupak	Ryby
+Makrela wędzona	p_makrela_wedzona	Ryby
+Makrela w pomidorach	p_makrela_w_pomidorach	Ryby
+Śledzie	p_sledzie	Ryby
+Śledź w oleju	p_sledz_w_oleju	Ryby
+Śledź w śmietanie	p_sledz_w_smietanie	Ryby
+Szprotki	p_szprotki	Ryby
+Sardynki	p_sardynki	Ryby
+Tuńczyk w puszce	p_tunczyk_w_puszce	Ryby
+Tuńczyk w oleju	p_tunczyk_w_oleju	Ryby
+Makaron	p_makaron	Makarony
+Makaron penne	p_makaron_penne	Makarony
+Ryż	p_ryz	Ryż, kasze i strączki
+Ryż w woreczkach	p_ryz_w_woreczkach	Ryż, kasze i strączki
+Ryż basmati	p_ryz_basmati	Ryż, kasze i strączki
+Ryż jaśminowy	p_ryz_jasminowy	Ryż, kasze i strączki
+Ryż brązowy	p_ryz_brazowy	Ryż, kasze i strączki
+Ryż do sushi	p_ryz_do_sushi	Ryż, kasze i strączki
+Płatki owsiane	p_platki_owsiane	Płatki i śniadanie
+Płatki kukurydziane	p_platki_kukurydziane	Płatki i śniadanie
+Płatki śniadaniowe	p_platki_sniadaniowe	Płatki i śniadanie
+Mąka	p_maka	Mąka i pieczenie
+Mąka pszenna	p_maka_pszenna	Mąka i pieczenie
+Mąka żytnia	p_maka_zytnia	Mąka i pieczenie
+Makaron świderki	p_makaron_swiderki	Makarony
+Makaron kokardki	p_makaron_kokardki	Makarony
+Makaron nitki	p_makaron_nitki	Makarony
+Makaron lasagne	p_makaron_lasagne	Makarony
+Makaron pełnoziarnisty	p_makaron_pelnoziarnisty	Makarony
+Makaron ryżowy	p_makaron_ryzowy	Makarony
+Makaron kolanka	p_makaron_kolanka	Makarony
+Makaron muszelki	p_makaron_muszelki	Makarony
+Ryż do risotto	p_ryz_do_risotto	Ryż, kasze i strączki
+Kuskus	p_kuskus	Ryż, kasze i strączki
+Kasza gryczana	p_kasza_gryczana	Ryż, kasze i strączki
+Kasza jaglana	p_kasza_jaglana	Ryż, kasze i strączki
+Kasza manna	p_kasza_manna	Ryż, kasze i strączki
+Kasza jęczmienna	p_kasza_jeczmienna	Ryż, kasze i strączki
+Kasza pęczak	p_kasza_peczak	Ryż, kasze i strączki
+Kasza bulgur	p_kasza_bulgur	Ryż, kasze i strączki
+Komosa ryżowa	p_komosa_ryzowa	Ryż, kasze i strączki
+Soczewica	p_soczewica	Ryż, kasze i strączki
+Ciecierzyca	p_ciecierzyca	Ryż, kasze i strączki
+Mąka ziemniaczana	p_maka_ziemniaczana	Mąka i pieczenie
+Mąka tortowa	p_maka_tortowa	Mąka i pieczenie
+Mąka krupczatka	p_maka_krupczatka	Mąka i pieczenie
+Musli	p_musli	Płatki i śniadanie
+Granola	p_granola	Płatki i śniadanie
+Otręby	p_otreby	Płatki i śniadanie
+Mąka kukurydziana	p_maka_kukurydziana	Mąka i pieczenie
+Mąka ryżowa	p_maka_ryzowa	Mąka i pieczenie
+Cukier	p_cukier	Mąka i pieczenie
+Groszek	p_groszek	Konserwy i słoiki
+Kukurydza w puszce	p_kukurydza_w_puszce	Konserwy i słoiki
+Fasola	p_fasola	Konserwy i słoiki
+Fasola czerwona	p_fasola_czerwona	Konserwy i słoiki
+Fasola biała	p_fasola_biala	Konserwy i słoiki
+Fasola w sosie pomidorowym	p_fasola_w_sosie_pomidorowym	Konserwy i słoiki
+Pomidory w puszce	p_pomidory_w_puszce	Konserwy i słoiki
+Dżem	p_dzem	Dżemy i miód
+Miód	p_miod	Dżemy i miód
+Krem czekoladowy	p_krem_czekoladowy	Dżemy i miód
+Krem orzechowy	p_krem_orzechowy	Dżemy i miód
+Majonez	p_majonez	Sosy i dodatki
+Majonez tradycyjny	p_majonez_kielecki	Sosy i dodatki
+Ketchup	p_ketchup	Sosy i dodatki
+Ketchup pikantny	p_ketchup_pikantny	Sosy i dodatki
+Musztarda	p_musztarda	Sosy i dodatki
+Oliwa	p_oliwa	Oleje i oliwy
+Olej	p_olej	Oleje i oliwy
+Passata	p_passata	Konserwy i słoiki
+Koncentrat pomidorowy	p_koncentrat_pomidorowy	Konserwy i słoiki
+Ogórki kiszone	p_ogorki_kiszone	Konserwy i słoiki
+Ogórki konserwowe	p_ogorki_konserwowe	Konserwy i słoiki
+Ogórki małosolne	p_ogorki_malosolne	Konserwy i słoiki
+Ciecierzyca w puszce	p_ciecierzyca_w_puszce	Konserwy i słoiki
+Brzoskwinie w puszce	p_brzoskwinie_w_puszce	Konserwy i słoiki
+Ananas w puszce	p_ananas_w_puszce	Konserwy i słoiki
+Grzyby marynowane	p_grzyby_marynowane	Konserwy i słoiki
+Musztarda sarepska	p_musztarda_sarepska	Sosy i dodatki
+Musztarda francuska	p_musztarda_francuska	Sosy i dodatki
+Chrzan	p_chrzan	Sosy i dodatki
+Sok z cytryny	p_sok_z_cytryny	Sosy i dodatki
+Pesto	p_pesto	Sosy i dodatki
+Sos do makaronu	p_sos_do_makaronu	Sosy i dodatki
+Sos sojowy	p_sos_sojowy	Sosy i dodatki
+Masło orzechowe	p_maslo_orzechowe	Dżemy i miód
+Konfitura	p_konfitura	Dżemy i miód
+Powidła	p_powidla	Dżemy i miód
+Syrop klonowy	p_syrop_klonowy	Dżemy i miód
+Papryka konserwowa	p_papryka_konserwowa	Konserwy i słoiki
+Koncentrat barszczu	p_koncentrat_barszczu	Zupy i buliony
+Zupa w proszku	p_zupa_w_proszku	Zupy i buliony
+Bulion	p_bulion	Zupy i buliony
+Olej rzepakowy	p_olej_rzepakowy	Oleje i oliwy
+Olej słonecznikowy	p_olej_slonecznikowy	Oleje i oliwy
+Olej kokosowy	p_olej_kokosowy	Oleje i oliwy
+Czekolada	p_czekolada	Słodycze
+Czekolada gorzka	p_czekolada_gorzka	Słodycze
+Czekolada mleczna	p_czekolada_mleczna	Słodycze
+Czekolada biała	p_czekolada_biala	Słodycze
+Czekolada z orzechami	p_czekolada_z_orzechami	Słodycze
+Ciastka	p_ciastka	Słodycze
+Ciastka owsiane	p_ciastka_owsiane	Słodycze
+Ciastka z nadzieniem	p_ciastka_z_nadzieniem	Słodycze
+Chipsy	p_chipsy	Przekąski
+Chipsy paprykowe	p_chipsy_paprykowe	Przekąski
+Chipsy solone	p_chipsy_solone	Przekąski
+Popcorn	p_popcorn	Przekąski
+Cukierki	p_cukierki	Słodycze
+Cukierki owocowe	p_cukierki_owocowe	Słodycze
+Żelki	p_zelki	Słodycze
+Żelki kwaśne	p_zelki_kwasne	Słodycze
+Lizaki	p_lizaki	Słodycze
+Lody	p_lody	Słodycze
+Lody w kubku	p_lody_w_kubku	Słodycze
+Lody rożki	p_lody_rozki	Słodycze
+Wafelki	p_wafelki	Słodycze
+Batony	p_batony	Słodycze
+Batony proteinowe	p_batony_proteinowe	Słodycze
+Batony zbożowe	p_batony_zbozowe	Słodycze
+Rogal	p_rogal	Słodycze
+Pralinki	p_pralinki	Słodycze
+Bombonierka	p_bombonierka	Słodycze
+Paluszki	p_paluszki	Przekąski
+Orzeszki	p_orzeszki	Przekąski
+Chrupki	p_chrupki	Przekąski
+Krówki	p_krowki	Słodycze
+Michałki	p_michalki	Słodycze
+Cukier puder	p_cukier_puder	Mąka i pieczenie
+Cukier trzcinowy	p_cukier_trzcinowy	Mąka i pieczenie
+Cukier waniliowy	p_cukier_waniliowy	Mąka i pieczenie
+Cukier wanilinowy	p_cukier_wanilinowy	Mąka i pieczenie
+Woda	p_woda	Napoje
+Woda gazowana	p_woda_gazowana	Napoje
+Woda niegazowana	p_woda_niegazowana	Napoje
+Woda mineralna	p_woda_mineralna	Napoje
+Woda smakowa	p_woda_smakowa	Napoje
+Woda lekko gazowana	p_woda_lekko_gazowana	Napoje
+Kawa	p_kawa	Kawa i herbata
+Kawa ziarnista	p_kawa_ziarnista	Kawa i herbata
+Kawa mielona	p_kawa_mielona	Kawa i herbata
+Kawa rozpuszczalna	p_kawa_rozpuszczalna	Kawa i herbata
+Woda źródlana	p_woda_zrodlana	Napoje
+Kawa bezkofeinowa	p_kawa_bezkofeinowa	Kawa i herbata
+Piwo	p_piwo	Alkohol
+Piwo bezalkoholowe	p_piwo_bezalkoholowe	Alkohol
+Wino	p_wino	Alkohol
+Sok	p_sok	Napoje
+Sok pomarańczowy	p_sok_pomaranczowy	Napoje
+Sok jabłkowy	p_sok_jablkowy	Napoje
+Sok multiwitamina	p_sok_multiwitamina	Napoje
+Sok z kartonu dla dzieci	p_sok_z_kartonu_dla_dzieci	Napoje
+Sok pomidorowy	p_sok_pomidorowy	Napoje
+Sok marchewkowy	p_sok_marchewkowy	Napoje
+Sok porzeczkowy	p_sok_porzeczkowy	Napoje
+Sok winogronowy	p_sok_winogronowy	Napoje
+Napój	p_napoj	Napoje
+Napój energetyczny	p_napoj_energetyczny	Napoje
+Napój izotoniczny	p_napoj_izotoniczny	Napoje
+Napój cytrynowy gazowany	p_napoj_cytrynowy_gazowany	Napoje
+Kawa zbożowa	p_kawa_zbozowa	Kawa i herbata
+Kakao	p_kakao	Kawa i herbata
+Herbata	p_herbata	Kawa i herbata
+Herbata czarna	p_herbata_czarna	Kawa i herbata
+Herbata zielona	p_herbata_zielona	Kawa i herbata
+Herbata owocowa	p_herbata_owocowa	Kawa i herbata
+Herbata ziołowa	p_herbata_ziolowa	Kawa i herbata
+Yerba mate	p_yerba_mate	Kawa i herbata
+Kapsułki do kawy	p_kapsulki_do_kawy	Kawa i herbata
+Napar miętowy	p_napar_mietowy	Kawa i herbata
+Wino czerwone	p_wino_czerwone	Alkohol
+Wino białe	p_wino_biale	Alkohol
+Szampan	p_szampan	Alkohol
+Cydr	p_cydr	Alkohol
+Prosecco	p_prosecco	Alkohol
+Wódka	p_wodka	Alkohol
+Cola	p_cola	Napoje
+Sól	p_sol	Przyprawy
+Sól morska	p_sol_morska	Przyprawy
+Sól himalajska	p_sol_himalajska	Przyprawy
+Pieprz	p_pieprz	Przyprawy
+Pieprz ziołowy	p_pieprz_ziolowy	Przyprawy
+Papryka słodka	p_papryka_slodka	Przyprawy
+Papryka ostra	p_papryka_ostra	Przyprawy
+Papryka wędzona	p_papryka_wedzona	Przyprawy
+Chili	p_chili	Przyprawy
+Czosnek granulowany	p_czosnek_granulowany	Przyprawy
+Cebula granulowana	p_cebula_granulowana	Przyprawy
+Kostki rosołowe	p_kostki_rosolowe	Zupy i buliony
+Bułka tarta	p_bulka_tarta	Mąka i pieczenie
+Ksylitol	p_ksylitol	Mąka i pieczenie
+Budyń w proszku	p_budyn_w_proszku	Mąka i pieczenie
+Imbir mielony	p_imbir_mielony	Przyprawy
+Curry	p_curry	Przyprawy
+Kurkuma	p_kurkuma	Przyprawy
+Kmin rzymski	p_kmin_rzymski	Przyprawy
+Kminek	p_kminek	Przyprawy
+Kolendra	p_kolendra	Przyprawy
+Oregano	p_oregano	Przyprawy
+Bazylia	p_bazylia	Przyprawy
+Majeranek	p_majeranek	Przyprawy
+Zioła prowansalskie	p_ziola_prowansalskie	Przyprawy
+Koper suszony	p_koper_suszony	Przyprawy
+Lubczyk	p_lubczyk	Przyprawy
+Liść laurowy	p_lisc_laurowy	Przyprawy
+Ziele angielskie	p_ziele_angielskie	Przyprawy
+Cynamon	p_cynamon	Przyprawy
+Gałka muszkatołowa	p_galka_muszkatolowa	Przyprawy
+Goździki	p_gozdziki	Przyprawy
+Kardamon	p_kardamon	Przyprawy
+Gorczyca	p_gorczyca	Przyprawy
+Sezam	p_sezam	Przyprawy
+Mak	p_mak	Przyprawy
+Przyprawa warzywna	p_vegeta	Przyprawy
+Galaretka w proszku	p_galaretka_w_proszku	Mąka i pieczenie
+Polewa czekoladowa	p_polewa_czekoladowa	Mąka i pieczenie
+Kakao do pieczenia	p_kakao_do_pieczenia	Mąka i pieczenie
+Drożdże	p_drozdze	Mąka i pieczenie
+Pizza mrożona	p_pizza_mrozona	Mrożonki
+Pizza margherita	p_pizza_margherita	Mrożonki
+Pizza z salami	p_pizza_z_salami	Mrożonki
+Frytki	p_frytki	Mrożonki
+Frytki do piekarnika	p_frytki_do_piekarnika	Mrożonki
+Pierogi	p_pierogi	Mrożonki
+Pierogi ruskie	p_pierogi_ruskie	Mrożonki
+Pierogi z mięsem	p_pierogi_z_miesem	Mrożonki
+Pierogi z kapustą i grzybami	p_pierogi_z_kapusta_i_grzybami	Mrożonki
+Pierogi z serem	p_pierogi_z_serem	Mrożonki
+Pierogi z owocami	p_pierogi_z_owocami	Mrożonki
+Warzywa na patelnię	p_warzywa_na_patelnie	Mrożonki
+Mieszanka warzyw	p_mieszanka_warzyw	Mrożonki
+Mieszanka chińska	p_mieszanka_chinska	Mrożonki
+Truskawki mrożone	p_truskawki_mrozone	Mrożonki
+Szpinak mrożony	p_szpinak_mrozony	Mrożonki
+Nuggetsy	p_nuggetsy	Mrożonki
+Lód w kostkach	p_lod_w_kostkach	Mrożonki
+Lody na patyku	p_lody_na_patyku	Mrożonki
+Lody familijne	p_lody_familijne	Mrożonki
+Zapiekanki	p_zapiekanki	Mrożonki
+Uszka	p_uszka	Mrożonki
+Kopytka	p_kopytka	Mrożonki
+Kluski śląskie	p_kluski_slaskie	Mrożonki
+Krokiety	p_krokiety	Mrożonki
+Placki ziemniaczane	p_placki_ziemniaczane	Mrożonki
+Brokuł mrożony	p_brokul_mrozony	Mrożonki
+Fasolka mrożona	p_fasolka_mrozona	Mrożonki
+Marchewka z groszkiem	p_marchewka_z_groszkiem	Mrożonki
+Zupa mrożona	p_zupa_mrozona	Mrożonki
+Płyn do naczyń	p_plyn_do_naczyn	Chemia
+Tabletki do zmywarki	p_tabletki_do_zmywarki	Chemia
+Sól do zmywarki	p_sol_do_zmywarki	Chemia
+Nabłyszczacz	p_nablyszczacz	Chemia
+Środek do czyszczenia zmywarki	p_srodek_do_czyszczenia_zmywarki	Chemia
+Proszek do prania	p_proszek_do_prania	Chemia
+Kapsułki do prania	p_kapsulki_do_prania	Chemia
+Worki na śmieci	p_worki_na_smieci	Kuchnia i jednorazowe
+Żel do prania	p_zel_do_prania	Chemia
+Płyn do prania kolorów	p_plyn_do_prania_kolorow	Chemia
+Worki na śmieci 35 l	p_worki_na_smieci_35_l	Kuchnia i jednorazowe
+Worki na śmieci 60 l	p_worki_na_smieci_60_l	Kuchnia i jednorazowe
+Worki na śmieci 120 l	p_worki_na_smieci_120_l	Kuchnia i jednorazowe
+Płyn do prania białego	p_plyn_do_prania_bialego	Chemia
+Płyn do prania czarnego	p_plyn_do_prania_czarnego	Chemia
+Płyn do płukania	p_plyn_do_plukania	Chemia
+Odplamiacz	p_odplamiacz	Chemia
+Wybielacz	p_wybielacz	Chemia
+Chusteczki wyłapujące kolor	p_chusteczki_wylapujace_kolor	Chemia
+Środek do czyszczenia pralki	p_srodek_do_czyszczenia_pralki	Chemia
+Płyn uniwersalny	p_plyn_uniwersalny	Chemia
+Płyn do podłóg	p_plyn_do_podlog	Chemia
+Płyn do szyb	p_plyn_do_szyb	Chemia
+Środek do mebli	p_srodek_do_mebli	Chemia
+Płyn do dezynfekcji	p_plyn_do_dezynfekcji	Chemia
+Mleczko do czyszczenia	p_mleczko_do_czyszczenia	Chemia
+Odtłuszczacz kuchenny	p_odtluszczacz_kuchenny	Chemia
+Środek do kuchenki	p_srodek_do_kuchenki	Chemia
+Środek do czyszczenia piekarnika	p_srodek_do_czyszczenia_piekarnika	Chemia
+Odkamieniacz	p_odkamieniacz	Chemia
+Środek do łazienki	p_srodek_do_lazienki	Chemia
+Płyn do kabin prysznicowych	p_plyn_do_kabin_prysznicowych	Chemia
+Płyn do WC	p_plyn_do_wc	Chemia
+Kostka do WC	p_kostka_do_wc	Chemia
+Zawieszka do WC	p_zawieszka_do_wc	Chemia
+Worki na śmieci 240 l	p_worki_na_smieci_240_l	Kuchnia i jednorazowe
+Worki do segregacji śmieci	p_worki_do_segregacji_smieci	Kuchnia i jednorazowe
+Ręczniki papierowe	p_reczniki_papierowe	Kuchnia i jednorazowe
+Folia aluminiowa	p_folia_aluminiowa	Kuchnia i jednorazowe
+Folia spożywcza	p_folia_spozywcza	Kuchnia i jednorazowe
+Udrażniacz rur	p_udrazniacz_rur	Chemia
+Odświeżacz powietrza	p_odswiezacz_powietrza	Chemia
+Środek na owady	p_srodek_na_owady	Chemia
+Gąbki	p_gabki	Chemia
+Ściereczki	p_sciereczki	Chemia
+Ściereczki z mikrofibry	p_sciereczki_z_mikrofibry	Chemia
+Papier toaletowy	p_papier_toaletowy	Higiena
+Papier toaletowy nawilżany	p_papier_toaletowy_nawilzany	Higiena
+Chusteczki	p_chusteczki	Higiena
+Chusteczki antybakteryjne	p_chusteczki_antybakteryjne	Higiena
+Mydło	p_mydlo	Higiena
+Mydło w płynie	p_mydlo_w_plynie	Higiena
+Żel pod prysznic	p_zel_pod_prysznic	Higiena
+Płyn do kąpieli	p_plyn_do_kapieli	Higiena
+Szampon	p_szampon	Higiena
+Suchy szampon	p_suchy_szampon	Higiena
+Odżywka do włosów	p_odzywka_do_wlosow	Higiena
+Maska do włosów	p_maska_do_wlosow	Higiena
+Plastry	p_plastry	Apteczka
+Leki przeciwbólowe	p_leki_przeciwbolowe	Apteczka
+Lakier do włosów	p_lakier_do_wlosow	Higiena
+Żel do włosów	p_zel_do_wlosow	Higiena
+Farba do włosów	p_farba_do_wlosow	Higiena
+Gumki do włosów	p_gumki_do_wlosow	Higiena
+Pasta do zębów	p_pasta_do_zebow	Higiena
+Szczoteczka do zębów	p_szczoteczka_do_zebow	Higiena
+Końcówki do szczoteczki elektrycznej	p_koncowki_do_szczoteczki_elektrycznej	Higiena
+Szczoteczki międzyzębowe	p_szczoteczki_miedzyzebowe	Higiena
+Nić dentystyczna	p_nic_dentystyczna	Higiena
+Płyn do płukania ust	p_plyn_do_plukania_ust	Higiena
+Wykałaczki	p_wykalaczki	Higiena
+Dezodorant	p_dezodorant	Higiena
+Dezodorant w sztyfcie	p_dezodorant_w_sztyfcie	Higiena
+Antyperspirant w kulce	p_antyperspirant_w_kulce	Higiena
+Antyperspirant w sprayu	p_antyperspirant_w_sprayu	Higiena
+Perfumy	p_perfumy	Higiena
+Maszynki do golenia	p_maszynki_do_golenia	Higiena
+Żyletki	p_zyletki	Higiena
+Pianka do golenia	p_pianka_do_golenia	Higiena
+Żel do golenia	p_zel_do_golenia	Higiena
+Woda po goleniu	p_woda_po_goleniu	Higiena
+Krem	p_krem	Higiena
+Krem do rąk	p_krem_do_rak	Higiena
+Krem do twarzy	p_krem_do_twarzy	Higiena
+Krem z filtrem	p_krem_z_filtrem	Higiena
+Balsam do ciała	p_balsam_do_ciala	Higiena
+Balsam do ust	p_balsam_do_ust	Higiena
+Żel do mycia twarzy	p_zel_do_mycia_twarzy	Higiena
+Płyn micelarny	p_plyn_micelarny	Higiena
+Chusteczki do demakijażu	p_chusteczki_do_demakijazu	Higiena
+Płatki kosmetyczne	p_platki_kosmetyczne	Higiena
+Paracetamol	p_paracetamol	Apteczka
+Ibuprofen	p_ibuprofen	Apteczka
+Witaminy	p_witaminy	Apteczka
+Syrop na kaszel	p_syrop_na_kaszel	Apteczka
+Krople do nosa	p_krople_do_nosa	Apteczka
+Termometr	p_termometr	Apteczka
+Prezerwatywy	p_prezerwatywy	Apteczka
+Pieluchy	p_pieluchy	Dziecko
+Pieluchy rozmiar 1	p_pieluchy_rozmiar_1	Dziecko
+Pieluchy rozmiar 2	p_pieluchy_rozmiar_2	Dziecko
+Pieluchy rozmiar 3	p_pieluchy_rozmiar_3	Dziecko
+Pieluchy rozmiar 4	p_pieluchy_rozmiar_4	Dziecko
+Pieluchy rozmiar 5	p_pieluchy_rozmiar_5	Dziecko
+Pieluchy rozmiar 6	p_pieluchy_rozmiar_6	Dziecko
+Pieluchomajtki	p_pieluchomajtki	Dziecko
+Chusteczki nawilżane	p_chusteczki_nawilzane	Dziecko
+Krem na odparzenia	p_krem_na_odparzenia	Dziecko
+Krem dla dzieci	p_krem_dla_dzieci	Dziecko
+Szampon dla dzieci	p_szampon_dla_dzieci	Dziecko
+Płyn do kąpieli dla dzieci	p_plyn_do_kapieli_dla_dzieci	Dziecko
+Żel pod prysznic dla dzieci	p_zel_pod_prysznic_dla_dzieci	Dziecko
+Pasta do zębów dla dzieci	p_pasta_do_zebow_dla_dzieci	Dziecko
+Szczoteczka do zębów dla dzieci	p_szczoteczka_do_zebow_dla_dzieci	Dziecko
+Mleko modyfikowane	p_mleko_modyfikowane	Dziecko
+Mleko następne	p_mleko_nastepne	Dziecko
+Kaszka	p_kaszka	Dziecko
+Kaszka mleczna	p_kaszka_mleczna	Dziecko
+Kaszka ryżowa	p_kaszka_ryzowa	Dziecko
+Obiadek w słoiczku	p_obiadek_w_sloiczku	Dziecko
+Deserek owocowy	p_deserek_owocowy	Dziecko
+Mus owocowy w tubce	p_mus_owocowy_w_tubce	Dziecko
+Jogurt dla dzieci	p_jogurt_dla_dzieci	Dziecko
+Serek w tubce	p_serek_w_tubce	Dziecko
+Karma dla psa	p_karma_dla_psa	Zwierzęta
+Sucha karma dla psa	p_sucha_karma_dla_psa	Zwierzęta
+Mokra karma dla psa	p_mokra_karma_dla_psa	Zwierzęta
+Przysmaki dla psa	p_przysmaki_dla_psa	Zwierzęta
+Gryzaki	p_gryzaki	Zwierzęta
+Kość do gryzienia	p_kosc_do_gryzienia	Zwierzęta
+Zabawka dla psa	p_zabawka_dla_psa	Zwierzęta
+Szampon dla psa	p_szampon_dla_psa	Zwierzęta
+Worki na psie odchody	p_worki_na_psie_odchody	Zwierzęta
+Karma dla kota	p_karma_dla_kota	Zwierzęta
+Sucha karma dla kota	p_sucha_karma_dla_kota	Zwierzęta
+Mokra karma dla kota	p_mokra_karma_dla_kota	Zwierzęta
+Przysmaki dla kota	p_przysmaki_dla_kota	Zwierzęta
+Zabawka dla kota	p_zabawka_dla_kota	Zwierzęta
+Żwirek	p_zwirek	Zwierzęta
+Żwirek dla kota zbrylający	p_zwirek_dla_kota_zbrylajacy	Zwierzęta
+Żwirek silikonowy	p_zwirek_silikonowy	Zwierzęta
+Obroża przeciw kleszczom	p_obroza_przeciw_kleszczom	Zwierzęta
+Krople na pchły	p_krople_na_pchly	Zwierzęta
+Podkłady dla zwierząt	p_podklady_dla_zwierzat	Zwierzęta
+Karma dla ryb	p_karma_dla_ryb	Zwierzęta
+Papaja	p_papaja	Owoce
+Marakuja	p_marakuja	Owoce
+Granat	p_granat	Owoce
+Figi	p_figi	Owoce
+Liczi	p_liczi	Owoce
+Kaki	p_kaki	Owoce
+Kokos	p_kokos	Owoce
+Owoce mrożone	p_owoce_mrozone	Owoce
+Bakłażan	p_baklazan	Warzywa
+Dynia	p_dynia	Warzywa
+Kukurydza	p_kukurydza	Warzywa
+Fasolka szparagowa	p_fasolka_szparagowa	Warzywa
+Groszek cukrowy	p_groszek_cukrowy	Warzywa
+Szparagi	p_szparagi	Warzywa
+Awokado	p_awokado	Warzywa
+Oliwki	p_oliwki	Warzywa
+Kiełki	p_kielki	Warzywa
+Czosnek niedźwiedzi	p_czosnek_niedzwiedzi	Zioła świeże
+Rabarbar	p_rabarbar	Warzywa
+Boczniaki	p_boczniaki	Grzyby
+Kurki	p_kurki	Grzyby
+Grzyby suszone	p_grzyby_suszone	Grzyby
+Sucharki	p_sucharki	Pieczywo
+Ciasto	p_ciasto	Pieczywo
+Babka	p_babka	Pieczywo
+Sernik	p_sernik	Pieczywo
+Szarlotka	p_szarlotka	Pieczywo
+Muffinki	p_muffinki	Pieczywo
+Gofry	p_gofry	Pieczywo
+Naleśniki	p_nalesniki	Pieczywo
+Maślanka	p_maslanka	Nabiał
+Budyń	p_budyn	Nabiał
+Desery mleczne	p_desery_mleczne	Nabiał
+Halloumi	p_halloumi	Sery
+Ricotta	p_ricotta	Sery
+Mascarpone	p_mascarpone	Sery
+Parmezan	p_parmezan	Sery
+Ser pleśniowy	p_ser_plesniowy	Sery
+Camembert	p_camembert	Sery
+Ser brie	p_ser_brie	Sery
+Kisiel	p_kisiel	Nabiał
+Galaretka	p_galaretka	Nabiał
+Boczek	p_boczek	Mięso
+Golonka	p_golonka	Mięso
+Mięso gulaszowe wieprzowe	p_mieso_gulaszowe_wieprzowe	Mięso
+Mielone wieprzowe	p_mielone_wieprzowe	Mięso
+Mięso mielone	p_mieso_mielone	Mięso
+Mięso mielone wieprzowo-wołowe	p_mieso_mielone_wieprzowo_wolowe	Mięso
+Klopsiki	p_klopsiki	Mięso
+Burgery	p_burgery	Mięso
+Wołowina	p_wolowina	Mięso
+Stek	p_stek	Mięso
+Mięso gulaszowe wołowe	p_mieso_gulaszowe_wolowe	Mięso
+Mielone wołowe	p_mielone_wolowe	Mięso
+Kości na rosół	p_kosci_na_rosol	Mięso
+Królik	p_krolik	Mięso
+Parówki	p_parowki	Wędliny
+Boczek wędzony	p_boczek_wedzony	Wędliny
+Boczek w plastrach	p_boczek_w_plastrach	Wędliny
+Pasztet	p_pasztet	Wędliny
+Pasztetowa	p_pasztetowa	Wędliny
+Kaszanka	p_kaszanka	Wędliny
+Smalec	p_smalec	Wędliny
+Tuńczyk w sosie własnym	p_tunczyk_w_sosie_wlasnym	Ryby
+Paprykarz	p_paprykarz	Ryby
+Pasta rybna	p_pasta_rybna	Ryby
+Paluszki rybne	p_paluszki_rybne	Ryby
+Surimi	p_surimi	Ryby
+Krewetki	p_krewetki	Ryby
+Kalmary	p_kalmary	Ryby
+Owoce morza	p_owoce_morza	Ryby
+Makaron tagliatelle	p_makaron_tagliatelle	Makarony
+Makaron jajeczny do rosołu	p_makaron_jajeczny_do_rosolu	Makarony
+Spaghetti	p_spaghetti	Makarony
+Kluski	p_kluski	Makarony
+Groch	p_groch	Ryż, kasze i strączki
+Proszek do pieczenia	p_proszek_do_pieczenia	Mąka i pieczenie
+Żelatyna	p_zelatyna	Mąka i pieczenie
+Aromat do ciasta	p_aromat_do_ciasta	Mąka i pieczenie
+Soda oczyszczona	p_soda_oczyszczona	Mąka i pieczenie
+Skrobia kukurydziana	p_skrobia_kukurydziana	Mąka i pieczenie
+Siemię lniane	p_siemie_lniane	Płatki i śniadanie
+Nasiona chia	p_nasiona_chia	Płatki i śniadanie
+Oliwki zielone	p_oliwki_zielone	Konserwy i słoiki
+Oliwki czarne	p_oliwki_czarne	Konserwy i słoiki
+Kapary	p_kapary	Konserwy i słoiki
+Mleczko kokosowe w puszce	p_mleczko_kokosowe_w_puszce	Konserwy i słoiki
+Pieczarki marynowane	p_pieczarki_marynowane	Konserwy i słoiki
+Buraczki tarte	p_buraczki_tarte	Konserwy i słoiki
+Marchewka z groszkiem w słoiku	p_marchewka_z_groszkiem_w_sloiku	Konserwy i słoiki
+Suszone pomidory	p_suszone_pomidory	Konserwy i słoiki
+Sos czosnkowy	p_sos_czosnkowy	Sosy i dodatki
+Sos barbecue	p_sos_barbecue	Sosy i dodatki
+Sos słodko-kwaśny	p_sos_slodko_kwasny	Sosy i dodatki
+Sos teriyaki	p_sos_teriyaki	Sosy i dodatki
+Sos tatarski	p_sos_tatarski	Sosy i dodatki
+Sos hamburgerowy	p_sos_hamburgerowy	Sosy i dodatki
+Sos tysiąca wysp	p_sos_tysiaca_wysp	Sosy i dodatki
+Zakwas na żurek	p_zakwas_na_zurek	Zupy i buliony
+Gumy do żucia	p_gumy_do_zucia	Słodycze
+Herbatniki	p_herbatniki	Słodycze
+Pierniki	p_pierniki	Słodycze
+Biszkopty	p_biszkopty	Słodycze
+Landrynki	p_landrynki	Słodycze
+Draże	p_draze	Słodycze
+Pianki marshmallow	p_pianki_marshmallow	Słodycze
+Wafle przekładane	p_wafle_przekladane	Słodycze
+Krakersy	p_krakersy	Przekąski
+Nachos	p_nachos	Przekąski
+Prażynki	p_prazynki	Przekąski
+Pestki słonecznika	p_pestki_slonecznika	Przekąski
+Cola bez cukru	p_cola_bez_cukru	Napoje
+Herbata mrożona	p_herbata_mrozona	Napoje
+Mleko kokosowe	p_mleko_kokosowe	Napoje
+Nektar	p_nektar	Napoje
+Oranżada	p_oranzada	Napoje
+Lemoniada	p_lemoniada	Napoje
+Syrop	p_syrop	Napoje
+Tonik	p_tonik	Napoje
+Czekolada do picia	p_czekolada_do_picia	Kawa i herbata
+Kawa mrożona	p_kawa_mrozona	Napoje
+Przyprawa w płynie	p_przyprawa_w_plynie	Przyprawy
+Przyprawa do kurczaka	p_przyprawa_do_kurczaka	Przyprawy
+Przyprawa do mięsa	p_przyprawa_do_miesa	Przyprawy
+Przyprawa do mięsa mielonego	p_przyprawa_do_miesa_mielonego	Przyprawy
+Przyprawa do grilla	p_przyprawa_do_grilla	Przyprawy
+Przyprawa do gyrosa	p_przyprawa_do_gyrosa	Przyprawy
+Przyprawa do kebaba	p_przyprawa_do_kebaba	Przyprawy
+Przyprawa do ryb	p_przyprawa_do_ryb	Przyprawy
+Przyprawa do ziemniaków	p_przyprawa_do_ziemniakow	Przyprawy
+Przyprawa do frytek	p_przyprawa_do_frytek	Przyprawy
+Przyprawa do piernika	p_przyprawa_do_piernika	Przyprawy
+Ocet	p_ocet	Przyprawy
+Ocet jabłkowy	p_ocet_jablkowy	Przyprawy
+Ocet balsamiczny	p_ocet_balsamiczny	Przyprawy
+Owoce leśne mrożone	p_owoce_lesne_mrozone	Mrożonki
+Maliny mrożone	p_maliny_mrozone	Mrożonki
+Ryba panierowana	p_ryba_panierowana	Mrożonki
+Krewetki mrożone	p_krewetki_mrozone	Mrożonki
+Ciasto francuskie	p_ciasto_francuskie	Mrożonki
+Bagietki z masłem czosnkowym	p_bagietki_z_maslem_czosnkowym	Mrożonki
+Groszek mrożony	p_groszek_mrozony	Mrożonki
+Kalafior mrożony	p_kalafior_mrozony	Mrożonki
+Włoszczyzna mrożona	p_wloszczyzna_mrozona	Mrożonki
+Krążki cebulowe	p_krazki_cebulowe	Mrożonki
+Papier do pieczenia	p_papier_do_pieczenia	Kuchnia i jednorazowe
+Rękaw do pieczenia	p_rekaw_do_pieczenia	Kuchnia i jednorazowe
+Woreczki śniadaniowe	p_woreczki_sniadaniowe	Kuchnia i jednorazowe
+Rękawice gumowe	p_rekawice_gumowe	Chemia
+Mopy wkład	p_mopy_wklad	Chemia
+Szczotka	p_szczotka	Chemia
+Miotła	p_miotla	Chemia
+Worki do odkurzacza	p_worki_do_odkurzacza	Chemia
+Rolka do ubrań	p_rolka_do_ubran	Chemia
+Baterie AA	p_baterie_aa	Chemia
+Baterie AAA	p_baterie_aaa	Chemia
+Żarówka	p_zarowka	Chemia
+Żarówka LED	p_zarowka_led	Chemia
+Świeczki	p_swieczki	Chemia
+Zapałki	p_zapalki	Chemia
+Woreczki strunowe	p_woreczki_strunowe	Kuchnia i jednorazowe
+Torebki do zamrażania	p_torebki_do_zamrazania	Kuchnia i jednorazowe
+Filtry do dzbanka	p_filtry_do_dzbanka	Kuchnia i jednorazowe
+Zapalniczka	p_zapalniczka	Chemia
+Taśma klejąca	p_tasma_klejaca	Chemia
+Wata	p_wata	Higiena
+Patyczki higieniczne	p_patyczki_higieniczne	Higiena
+Zmywacz do paznokci	p_zmywacz_do_paznokci	Higiena
+Pilnik do paznokci	p_pilnik_do_paznokci	Higiena
+Podpaski	p_podpaski	Higiena
+Wkładki higieniczne	p_wkladki_higieniczne	Higiena
+Tampony	p_tampony	Higiena
+Płyn do higieny intymnej	p_plyn_do_higieny_intymnej	Higiena
+Płyn do soczewek	p_plyn_do_soczewek	Higiena
+Sól fizjologiczna	p_sol_fizjologiczna	Apteczka
+Bandaż	p_bandaz	Apteczka
+Mleko smakowe	p_mleko_smakowe	Dziecko
+Płatki śniadaniowe czekoladowe	p_platki_sniadaniowe_czekoladowe	Dziecko
+Chrupki kukurydziane	p_chrupki_kukurydziane	Dziecko
+Biszkopty dla dzieci	p_biszkopty_dla_dzieci	Dziecko
+Butelka	p_butelka	Dziecko
+Smoczek	p_smoczek	Dziecko
+Zabawka	p_zabawka	Dziecko
+Kredki	p_kredki	Dziecko
+Plastelina	p_plastelina	Dziecko
+Baterie do zabawek	p_baterie_do_zabawek	Dziecko
+Karma dla ptaków	p_karma_dla_ptakow	Zwierzęta
+Karma dla gryzoni	p_karma_dla_gryzoni	Zwierzęta
+Karma dla królika	p_karma_dla_krolika	Zwierzęta
+Karma dla chomika	p_karma_dla_chomika	Zwierzęta
+Siano	p_siano	Zwierzęta
+Surówka colesław	p_surowka_coleslaw	Dania gotowe
+Sałatka jarzynowa	p_salatka_jarzynowa	Dania gotowe
+Sałatka ziemniaczana	p_salatka_ziemniaczana	Dania gotowe
+Sałatka grecka	p_salatka_grecka	Dania gotowe
+Sałatka Cezar	p_salatka_cezar	Dania gotowe
+Sałatka z tuńczykiem	p_salatka_z_tunczykiem	Dania gotowe
+Sałatka śledziowa	p_salatka_sledziowa	Dania gotowe
+Bigos	p_bigos	Dania gotowe
+Gołąbki	p_golabki	Dania gotowe
+Zupa pomidorowa	p_zupa_pomidorowa	Dania gotowe
+Rosół	p_rosol	Dania gotowe
+Żurek	p_zurek	Dania gotowe
+Barszcz czerwony	p_barszcz_czerwony	Dania gotowe
+Kebab	p_kebab	Dania gotowe
+Lasagne gotowe	p_lasagne_gotowe	Dania gotowe
+Pyzy	p_pyzy	Dania gotowe
+Kotlet drobiowy	p_kotlet_drobiowy	Dania gotowe
+Kotlet schabowy panierowany	p_kotlet_schabowy_panierowany	Dania gotowe
+Krokiety z serem i pieczarkami	p_krokiety_z_serem_i_pieczarkami	Dania gotowe
+Mizeria	p_mizeria	Dania gotowe
+Papryka faszerowana	p_papryka_faszerowana	Dania gotowe
+Spaghetti bolognese	p_spaghetti_bolognese	Dania gotowe
+Sushi	p_sushi	Dania gotowe
+Pasta jajeczna	p_pasta_jajeczna	Dania gotowe
+Pulpety w sosie	p_pulpety_w_sosie	Dania gotowe
+Makaron smażony	p_makaron_smazony	Dania gotowe
+Wrap z kurczakiem	p_wrap_z_kurczakiem	Dania gotowe
+Kanapka z bagietki	p_kanapka_z_bagietki	Dania gotowe
+Naleśniki wytrawne	p_nalesniki_wytrawne	Dania gotowe
+Naleśniki z serem	p_nalesniki_z_serem	Dania gotowe
+Pampuchy	p_pampuchy	Dania gotowe
+Galaretka drobiowa	p_galaretka_drobiowa	Dania gotowe
+Węgiel drzewny	p_wegiel_drzewny	Grill
+Brykiet	p_brykiet	Grill
+Rozpałka do grilla	p_rozpalka_do_grilla	Grill
+Tacki aluminiowe	p_tacki_aluminiowe	Grill
+Patyczki do szaszłyków	p_patyczki_do_szaszlykow	Grill
+Szczypce do grilla	p_szczypce_do_grilla	Grill
+Szczotka do grilla	p_szczotka_do_grilla	Grill
+Ruszt	p_ruszt	Grill
+Zapalarka	p_zapalarka	Grill
+Rękawice do grilla	p_rekawice_do_grilla	Grill
+Grill jednorazowy	p_grill_jednorazowy	Grill
+Zrębki do wędzenia	p_zrebki_do_wedzenia	Grill
+Płyn do czyszczenia grilla	p_plyn_do_czyszczenia_grilla	Grill
+Marynata do mięsa	p_marynata_do_miesa	Grill
+Szaszłyki z kiełbasą	p_szaszlyki_z_kielbasa	Grill
+Szaszłyki warzywne	p_szaszlyki_warzywne	Grill
+Zeszyt w kratkę	p_zeszyt_w_kratke	Szkoła i przedszkole
+Zeszyt w linię	p_zeszyt_w_linie	Szkoła i przedszkole
+Długopis	p_dlugopis	Szkoła i przedszkole
+Ołówek	p_olowek	Szkoła i przedszkole
+Gumka do ścierania	p_gumka_do_scierania	Szkoła i przedszkole
+Temperówka	p_temperowka	Szkoła i przedszkole
+Linijka	p_linijka	Szkoła i przedszkole
+Nożyczki szkolne	p_nozyczki_szkolne	Szkoła i przedszkole
+Klej w sztyfcie	p_klej_w_sztyfcie	Szkoła i przedszkole
+Blok rysunkowy	p_blok_rysunkowy	Szkoła i przedszkole
+Blok techniczny	p_blok_techniczny	Szkoła i przedszkole
+Papier kolorowy	p_papier_kolorowy	Szkoła i przedszkole
+Papier do drukarki	p_papier_do_drukarki	Szkoła i przedszkole
+Farby plakatowe	p_farby_plakatowe	Szkoła i przedszkole
+Farby akwarelowe	p_farby_akwarelowe	Szkoła i przedszkole
+Pędzelki	p_pedzelki	Szkoła i przedszkole
+Flamastry	p_flamastry	Szkoła i przedszkole
+Zakreślacze	p_zakreslacze	Szkoła i przedszkole
+Piórnik	p_piornik	Szkoła i przedszkole
+Plecak szkolny	p_plecak_szkolny	Szkoła i przedszkole
+Śniadaniówka	p_sniadaniowka	Szkoła i przedszkole
+Bidon	p_bidon	Szkoła i przedszkole
+Teczka	p_teczka	Szkoła i przedszkole
+Koszulki na dokumenty	p_koszulki_na_dokumenty	Szkoła i przedszkole
+Cyrkiel	p_cyrkiel	Szkoła i przedszkole
+Kątomierz	p_katomierz	Szkoła i przedszkole
+Kreda	p_kreda	Szkoła i przedszkole
+Korektor w taśmie	p_korektor_w_tasmie	Szkoła i przedszkole
+Naboje do pióra	p_naboje_do_piora	Szkoła i przedszkole
+Bibuła	p_bibula	Szkoła i przedszkole
+Okładki na książki	p_okladki_na_ksiazki	Szkoła i przedszkole
+Karteczki samoprzylepne	p_karteczki_samoprzylepne	Szkoła i przedszkole
+Ziemia do kwiatów	p_ziemia_do_kwiatow	Ogród
+Nawóz do kwiatów	p_nawoz_do_kwiatow	Ogród
+Nawóz do trawnika	p_nawoz_do_trawnika	Ogród
+Nawóz do pomidorów	p_nawoz_do_pomidorow	Ogród
+Nasiona	p_nasiona	Ogród
+Nasiona trawy	p_nasiona_trawy	Ogród
+Rękawice ogrodowe	p_rekawice_ogrodowe	Ogród
+Kora ogrodowa	p_kora_ogrodowa	Ogród
+Doniczka	p_doniczka	Ogród
+Konewka	p_konewka	Ogród
+Łopatka ogrodowa	p_lopatka_ogrodowa	Ogród
+Grabki	p_grabki	Ogród
+Sekator	p_sekator	Ogród
+Wąż ogrodowy	p_waz_ogrodowy	Ogród
+Zraszacz	p_zraszacz	Ogród
+Sznurek ogrodniczy	p_sznurek_ogrodniczy	Ogród
+Letni płyn do spryskiwaczy	p_letni_plyn_do_spryskiwaczy	Samochód
+Zimowy płyn do spryskiwaczy	p_zimowy_plyn_do_spryskiwaczy	Samochód
+Zapach samochodowy	p_zapach_samochodowy	Samochód
+Płyn chłodniczy	p_plyn_chlodniczy	Samochód
+Płyn do kokpitu	p_plyn_do_kokpitu	Samochód
+Płyn do felg	p_plyn_do_felg	Samochód
+Płyn do szyb samochodowych	p_plyn_do_szyb_samochodowych	Samochód
+Olej silnikowy	p_olej_silnikowy	Samochód
+Szampon samochodowy	p_szampon_samochodowy	Samochód
+Wosk samochodowy	p_wosk_samochodowy	Samochód
+Skrobaczka do szyb	p_skrobaczka_do_szyb	Samochód
+Gąbka samochodowa	p_gabka_samochodowa	Samochód
+Wycieraczki samochodowe	p_wycieraczki_samochodowe	Samochód
+Odmrażacz do szyb	p_odmrazacz_do_szyb	Samochód
+Kable rozruchowe	p_kable_rozruchowe	Samochód
+Bezpieczniki samochodowe	p_bezpieczniki_samochodowe	Samochód
+Balony	p_balony	Imprezy
+Świeczki urodzinowe	p_swieczki_urodzinowe	Imprezy
+Talerzyki papierowe	p_talerzyki_papierowe	Imprezy
+Kubki papierowe	p_kubki_papierowe	Imprezy
+Serwetki	p_serwetki	Imprezy
+Słomki papierowe	p_slomki_papierowe	Imprezy
+Czapeczki urodzinowe	p_czapeczki_urodzinowe	Imprezy
+Konfetti	p_konfetti	Imprezy
+Serpentyny	p_serpentyny	Imprezy
+Papier do pakowania prezentów	p_papier_do_pakowania_prezentow	Imprezy
+Torebka prezentowa	p_torebka_prezentowa	Imprezy
+Wstążka	p_wstazka	Imprezy
+Obrus jednorazowy	p_obrus_jednorazowy	Imprezy
+Widelce drewniane	p_widelce_drewniane	Imprezy
+Noże drewniane	p_noze_drewniane	Imprezy
+Łyżki drewniane	p_lyzki_drewniane	Imprezy
+Tofu naturalne	p_tofu_naturalne	Produkty roślinne
+Tofu wędzone	p_tofu_wedzone	Produkty roślinne
+Hummus	p_hummus	Produkty roślinne
+Kotlety roślinne	p_kotlety_roslinne	Produkty roślinne
+Kotlety sojowe	p_kotlety_sojowe	Produkty roślinne
+Tempeh	p_tempeh	Produkty roślinne
+Jogurt roślinny	p_jogurt_roslinny	Produkty roślinne
+Ser roślinny	p_ser_roslinny	Produkty roślinne
+Parówki roślinne	p_parowki_roslinne	Produkty roślinne
+Roślinne mielone	p_roslinne_mielone	Produkty roślinne
+Falafel	p_falafel	Produkty roślinne
+Seitan	p_seitan	Produkty roślinne
+Pasta z soczewicy	p_pasta_z_soczewicy	Produkty roślinne
+Pasta z fasoli	p_pasta_z_fasoli	Produkty roślinne
+Majonez wegański	p_majonez_weganski	Produkty roślinne
+Przedłużacz	p_przedluzacz	Dom i gospodarcze
+Opaski zaciskowe	p_opaski_zaciskowe	Dom i gospodarcze
+Taśma izolacyjna	p_tasma_izolacyjna	Dom i gospodarcze
+Taśma naprawcza	p_tasma_naprawcza	Dom i gospodarcze
+Klej błyskawiczny	p_klej_blyskawiczny	Dom i gospodarcze
+Baterie pastylkowe	p_baterie_pastylkowe	Dom i gospodarcze
+Śrubokręt	p_srubokret	Dom i gospodarcze
+Wkręty	p_wkrety	Dom i gospodarcze
+Gwoździe	p_gwozdzie	Dom i gospodarcze
+Młotek	p_mlotek	Dom i gospodarcze
+Latarka	p_latarka	Dom i gospodarcze
+Miarka zwijana	p_miarka_zwijana	Dom i gospodarcze
+Listwa zasilająca	p_listwa_zasilajaca	Dom i gospodarcze
+Gumki recepturki	p_gumki_recepturki	Dom i gospodarcze
+Klamerki do prania	p_klamerki_do_prania	Dom i gospodarcze
+Linka do prania	p_linka_do_prania	Dom i gospodarcze
+Zestaw do szycia	p_zestaw_do_szycia	Dom i gospodarcze
+Agrafki	p_agrafki	Dom i gospodarcze
+Pasta do butów	p_pasta_do_butow	Dom i gospodarcze
+Szczotka do butów	p_szczotka_do_butow	Dom i gospodarcze
+Wieszaki na ubrania	p_wieszaki_na_ubrania	Dom i gospodarcze
+Pudełko do przechowywania	p_pudelko_do_przechowywania	Dom i gospodarcze
+Lejek	p_lejek	Dom i gospodarcze
+Nożyczki kuchenne	p_nozyczki_kuchenne	Dom i gospodarcze
+Obieraczka	p_obieraczka	Dom i gospodarcze
+Tarka	p_tarka	Dom i gospodarcze
+Łopatka silikonowa	p_lopatka_silikonowa	Dom i gospodarcze
+Trzepaczka	p_trzepaczka	Dom i gospodarcze
+Deska do krojenia	p_deska_do_krojenia	Dom i gospodarcze
+Pojemnik na żywność	p_pojemnik_na_zywnosc	Dom i gospodarcze
+Ścierka kuchenna	p_scierka_kuchenna	Dom i gospodarcze
+Rękawice kuchenne	p_rekawice_kuchenne	Dom i gospodarcze
