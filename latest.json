@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
-  "versionName": "0.18",
-  "sha256": "2dee1209cec42c5c21f67e696cea8f80c584b549e0c363e90312ada8be9e42c8",
-  "notes": "40 dokładniejszych działów, pokrewne produkty obok siebie, połączone powtórki, 7 nowych produktów, szybsza wyszukiwarka"
+  "versionCode": 32,
+  "versionName": "0.32",
+  "sha256": "603475616e09b23cf697b07ad3401381b12120e8dbaf589bbaa7126be178878f",
+  "notes": "Nowy wygląd listy, animowane odhaczanie z koszykiem, Cofnij po usunięciu, zmiana ilości „– 1 +”, okna od dołu, koniec zakupów z podsumowaniem, motyw AMOLED, raport błędów w Ustawieniach"
 }
